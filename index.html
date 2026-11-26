@@ -69,9 +69,35 @@
     display:inline-block;color:#87e7ef;font-weight:800;letter-spacing:.08em;
     font-size:.8rem;margin-bottom:14px;
   }
-  h1{font-size:clamp(2.35rem,5vw,4.6rem);line-height:1.05;margin:.1em 0 .3em}
+  .hero .eyebrow{display:block;text-align:center;margin-bottom:20px}
+  .hero-headline{
+    font-family:"Barlow Semi Condensed","Arial Narrow",system-ui,sans-serif;
+    font-size:clamp(2rem,8.6vw,4.4rem);
+    font-weight:850;
+    letter-spacing:-.035em;
+    line-height:1.05;
+    margin:0 0 22px;
+    text-align:center;
+  }
+  .hero-headline > span{display:block}
+  .hero-headline > span + span{margin-top:.12em}
+  .hero-headline .data-accent{color:#a8f2fa}
+  .hero-headline .control-line{font-size:1.12em}
+  .hero-headline .control-accent{color:#00e4ca}
+  .hero-headline::after{
+    content:"";
+    display:block;
+    width:clamp(68px,32%,124px);
+    height:4px;
+    margin:18px auto 0;
+    background:#00e4ca;
+    border-radius:2px;
+  }
+  @media (min-width:821px){
+    .hero-headline{font-size:clamp(2rem,4.5vw,4.4rem)}
+  }
   .hero p{font-size:1.14rem;color:#d8edf1;max-width:640px}
-  .hero .hero-slogan{margin:0 0 16px;color:#8ff5e8;font-size:clamp(1.35rem,3vw,1.9rem);font-weight:750;font-style:italic;text-align:center;line-height:1.25;text-wrap:balance}
+  .hero .hero-slogan{margin:0 auto 20px;color:#b1e2e5;font-size:clamp(1.35rem,3vw,1.9rem);font-weight:750;font-style:italic;text-align:center;line-height:1.25;text-wrap:balance}
   .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
   .logo-card{
     background:white;border-radius:24px;padding:20px;
@@ -357,7 +383,11 @@
       <div class="wrap hero-grid">
         <div>
           <span class="eyebrow">Security • Automation • Connectivity</span>
-          <h1>Your Home<br>Your Data<br>Your Control</h1>
+          <h1 class="hero-headline">
+            <span>Your Home</span>
+            <span>Your <span class="data-accent">Data</span></span>
+            <span class="control-line">Your <span class="control-accent">Control</span></span>
+          </h1>
           <p class="hero-slogan">Smart homes for people who value privacy and security</p>
           <p>Privacy first home technology designed to put control back where it belongs — in your hands. We design connected security and automation systems around the way you actually want your home to work.</p>
           <div class="hero-actions">
