@@ -265,7 +265,9 @@
   .owner-statement-copy p{margin:0 0 17px;color:#dcecf1;font-size:1.05rem}
   .owner-statement-copy p:last-child{margin-bottom:0}
   /* Process */
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .mobile-process-link{display:none}
+  #process{scroll-margin-top:110px}
+  .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   .step-num{color:var(--teal);font-weight:900;letter-spacing:.06em;font-size:.8rem;margin-bottom:8px}
 
   /* Coming soon */
@@ -343,6 +345,8 @@
   .small{font-size:.9rem;color:#96aeb8;margin-top:12px}
 
   @media (max-width:820px){
+    .mobile-process-link{display:inline-block}
+    #process{scroll-margin-top:100px}
     .hero-grid,.contact-grid,.integration-grid,.dashboard-grid,.partner-grid{grid-template-columns:1fr}
     .cards,.steps{grid-template-columns:1fr}
     .integration-list{grid-template-columns:1fr}
@@ -422,6 +426,7 @@
           <a href="#why-this-makes-sense">Why It Makes Sense</a>
           <a href="#integrations">Integrations</a>
           <a href="#mission">Mission</a>
+          <a href="#process">What to Expect</a>
           <a href="#contact">Contact</a>
           <a class="btn" href="mailto:spikerhometechnologies@gmail.com">Get in Touch</a>
         </div>
@@ -444,6 +449,7 @@
           <div class="hero-actions">
             <a class="btn" href="#contact">Contact Us</a>
             <a class="btn secondary" href="#integrations">Explore Integrations</a>
+            <a class="btn secondary mobile-process-link" href="#process">What to Expect</a>
           </div>
         </div>
         <div class="logo-card">
@@ -675,29 +681,59 @@
       </div>
     </section>
 
-    <section class="tight">
+    <section id="process" class="tight" aria-labelledby="process-heading">
       <div class="wrap">
         <div class="section-title">
-          <h2>Simple. Transparent. Owner-Focused.</h2>
-          <p>Our approach to designing and installing your system.</p>
+          <h2 id="process-heading">What to Expect</h2>
+          <p>From the first conversation to the final walkthrough and follow-up, here’s how we set up a system that fits your home and puts you in control.</p>
         </div>
-        <div class="steps">
-          <div class="card">
-            <div class="step-num">01 — DISCOVER</div>
-            <h3>Understand your home</h3>
-            <p>We start with your property, priorities, existing equipment, and goals.</p>
-          </div>
-          <div class="card">
-            <div class="step-num">02 — DESIGN</div>
-            <h3>Build the right system</h3>
-            <p>We recommend technology that fits your needs instead of forcing you into a preset package.</p>
-          </div>
-          <div class="card">
-            <div class="step-num">03 — CONNECT</div>
-            <h3>Put you in control</h3>
-            <p>We configure and explain your system so you can confidently use and manage it.</p>
-          </div>
-        </div>
+        <ol class="steps" role="list">
+          <li class="card">
+            <div class="step-num">STEP 1</div>
+            <h3>Tell us what you need</h3>
+            <p>Start with a call or email. We’ll ask what you want to protect or automate, what you already own, and what budget and timing work for you. Then we’ll arrange a demo and a home walkthrough.</p>
+          </li>
+          <li class="card">
+            <div class="step-num">STEP 2</div>
+            <h3>See how it works</h3>
+            <p>Try live camera views, recorded clips, phone alerts, and everyday automations. We’ll show where recordings are stored and how you control who can see them.</p>
+          </li>
+          <li class="card">
+            <div class="step-num">STEP 3</div>
+            <h3>Walk through your home</h3>
+            <p>We’ll look at entrances, driveways, blind spots, lighting, and where you want privacy. We’ll check your existing equipment, network coverage, power, and practical cable routes before recommending camera and device locations.</p>
+          </li>
+          <li class="card">
+            <div class="step-num">STEP 4</div>
+            <h3>Review the plan and quote</h3>
+            <p>We’ll recommend cameras, sensors, storage, and automations that fit your home. The written quote explains what we can reuse, what we’ll install, what it costs, and how long it should take. Once you approve it, we’ll schedule the work.</p>
+          </li>
+          <li class="card">
+            <div class="step-num">STEP 5</div>
+            <h3>Install and configure</h3>
+            <p>On installation day, we’ll confirm device locations and cable routes with you. Then we’ll mount and connect everything, set up your dashboard and local recording where included, and configure privacy settings and household access.</p>
+          </li>
+          <li class="card">
+            <div class="step-num">STEP 6</div>
+            <h3>Test the whole system</h3>
+            <p>We’ll verify camera views, recordings and playback, alerts on your phone, and how sensors and routines respond. Where included, we’ll test remote viewing and check how the system recovers after a connection interruption. We’ll adjust settings and retest as needed.</p>
+          </li>
+          <li class="card">
+            <div class="step-num">STEP 7</div>
+            <h3>Learn it hands-on</h3>
+            <p>You’ll use your own phone or tablet to check a live view, find a recording, and run a routine. We’ll show you how to manage alerts and access, answer your questions, and leave you with a quick-start guide and support contact.</p>
+          </li>
+          <li class="card">
+            <div class="step-num">STEP 8</div>
+            <h3>Do a final walkthrough</h3>
+            <p>Before we leave, we’ll tidy the work areas, review what was installed, and confirm that you can access and manage your system. We’ll go over the final invoice and any remaining items together.</p>
+          </li>
+          <li class="card">
+            <div class="step-num">STEP 9</div>
+            <h3>Check in after installation</h3>
+            <p>We’ll follow up after you’ve had time to use the system and check in periodically. Tell us if an alert fires too often, a camera needs an adjustment, or you want to add a device or routine.</p>
+          </li>
+        </ol>
       </div>
     </section>
 
