@@ -171,6 +171,11 @@
   .monitoring-summary{margin:20px 0 0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.96rem}
   .monitoring-summary strong{display:block;color:var(--navy);margin-bottom:4px}
   .integration-title{display:flex;align-items:center;gap:14px;margin:0 0 18px;font-size:1.15rem;color:var(--navy)}
+  /* Branded SpikerHT offerings */
+  #integrations .integration-title{margin-bottom:10px;align-items:center}
+  #integrations .offering-brand{color:#087889;font-weight:850}
+  #integrations .offering-description{margin:0 0 18px;color:var(--muted);font-size:.96rem;line-height:1.55}
+
   .integration-icon{
     display:grid;place-items:center;width:42px;height:42px;flex:0 0 42px;border-radius:12px;
     color:var(--teal);background:#e8f8fa;font-size:1.2rem;
@@ -535,7 +540,7 @@
           <a href="#why-this-makes-sense"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5z M3 12l9 5 9-5 M3 16l9 5 9-5"/></svg><span>Why It Makes Sense</span></a>
           <a href="#cyber-defense"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.3 7.6 8 9 4.7-1.4 8-4.5 8-9V6l-8-3z M8.5 12l2.5 2.5 4.5-5"/></svg><span>Cyber Defense</span></a>
           <a href="#command-center"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 22h8m-4-4v4M7 11h3l2-4 2 7 2-3h2"/></svg><span>Technology in Action</span></a>
-          <a href="#integrations"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 9V3 M9 12H3 M15 12h6 M12 15v6"/><circle cx="12" cy="3" r="1"/><circle cx="3" cy="12" r="1"/><circle cx="21" cy="12" r="1"/><circle cx="12" cy="21" r="1"/></svg><span>Integrations</span></a>
+          <a href="#integrations"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 9V3 M9 12H3 M15 12h6 M12 15v6"/><circle cx="12" cy="3" r="1"/><circle cx="3" cy="12" r="1"/><circle cx="21" cy="12" r="1"/><circle cx="12" cy="21" r="1"/></svg><span>Offerings</span></a>
           <a href="#process"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2 M8 10l2 2 5-5 M8 16h8"/></svg><span>What to Expect</span></a>
           <a href="#contact"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span>Contact</span></a>
           <a class="btn" href="mailto:Travis@SpikerHT.com">Get in Touch <span aria-hidden="true">›</span></a>
@@ -569,7 +574,7 @@
           <p>Privacy first home technology designed to put control back where it belongs — in your hands. We design connected security, automation and cyber defense solutions around the way you actually want your home to work.</p>
           <div class="hero-actions">
             <a class="btn" href="#contact">Contact Us</a>
-            <a class="btn secondary" href="#integrations">Explore Integrations</a>
+            <a class="btn secondary" href="#integrations">Explore Offerings</a>
             <a class="btn secondary mobile-process-link" href="#process">What to Expect</a>
           </div>
         </div>
@@ -693,80 +698,101 @@
       </div>
     </section>
 
-    <section id="integrations" class="integrations">
+    <section id="integrations" class="integrations" aria-labelledby="offerings-heading">
       <div class="wrap">
         <div class="section-title left">
           <span class="eyebrow" style="color:var(--teal)">Built Around Your Home</span>
-          <h2>One smart environment. Your devices. Your control.</h2>
-          <p>Explore the technology we can bring together in a customized system.</p>
+          <h2 id="offerings-heading">SpikerHT Offerings</h2>
+          <p>Seven offerings. One connected home. Choose the solutions that fit your household today, with room to grow as your needs evolve.</p>
         </div>
         <div class="integration-grid">
           <article class="integration-card">
-            <h3 class="integration-title"><span class="integration-icon">◉</span>Security Cameras</h3>
+            <h3 class="integration-title"><span class="integration-icon" aria-hidden="true">◉</span><span><span class="offering-brand">SpikerHT</span> Security</span></h3>
+            <p class="offering-description">See what is happening at home with intelligent detections and local recordings you control.</p>
             <ul class="integration-list">
-              <li>Indoor Cameras</li><li>Outdoor Cameras</li>
-              <li>Doorbell Cameras</li><li>Spotlight Cameras</li>
-              <li>Floodlight Cameras</li><li>Solar Powered Cameras</li>
-              <li>Secure Encrypted Local Video Storage</li>
+              <li>Indoor Cameras</li>
+              <li>Outdoor Cameras</li>
+              <li>Doorbell Cameras</li>
+              <li>Spotlight Cameras</li>
+              <li>Floodlight Cameras</li>
+              <li>Solar Powered Cameras</li>
+              <li>Person, Vehicle &amp; Animal Detection</li>
+              <li>Overnight Security Activity Reviews</li>
+              <li>Local Video Storage &amp; Supported Encryption</li>
             </ul>
           </article>
           <article class="integration-card">
-            <h3 class="integration-title"><span class="integration-icon">⌁</span>Safety &amp; Sensors</h3>
+            <h3 class="integration-title"><span class="integration-icon" aria-hidden="true">⌁</span><span><span class="offering-brand">SpikerHT</span> Home Safety</span></h3>
+            <p class="offering-description">Stay informed about potential household hazards and important changes throughout your home.</p>
             <ul class="integration-list">
-              <li>Door Sensors</li><li>Window Sensors</li>
-              <li>Glass Break Sensors</li><li>Water Leak Sensors</li>
-              <li>Smart CO Detectors</li><li>Air Quality Monitoring</li>
+              <li>Door Sensors</li>
+              <li>Window Sensors</li>
+              <li>Glass Break Sensors</li>
+              <li>Water Leak Sensors</li>
+              <li>Smart CO Detectors</li>
+              <li>Air Quality Monitoring</li>
             </ul>
           </article>
           <article class="integration-card">
-            <h3 class="integration-title"><span class="integration-icon">⌂</span>Smart Home Controls</h3>
+            <h3 class="integration-title"><span class="integration-icon" aria-hidden="true">⌂</span><span><span class="offering-brand">SpikerHT</span> Automations</span></h3>
+            <p class="offering-description">Make everyday life easier with lighting, comfort and routines that work around your household.</p>
             <ul class="integration-list">
-              <li>Smart Thermostats</li><li>Smart Outlets</li>
-              <li>Smart Lighting</li><li>Smart Locks</li>
-              <li>Custom Routines &amp; Automations</li><li>Remote Control &amp; Notifications</li>
+              <li>Smart Thermostats</li>
+              <li>Smart Outlets</li>
+              <li>Smart Lighting</li>
+              <li>Custom Routines &amp; Automations</li>
+              <li>Remote Control &amp; Notifications</li>
             </ul>
           </article>
           <article class="integration-card">
-            <h3 class="integration-title"><span class="integration-icon">↗</span>Access &amp; Outdoor Automation</h3>
+            <h3 class="integration-title"><span class="integration-icon" aria-hidden="true">↗</span><span><span class="offering-brand">SpikerHT</span> Smart Access</span></h3>
+            <p class="offering-description">Manage compatible entry points and outdoor technology from one connected system.</p>
             <ul class="integration-list">
-              <li>Remote Garage Door Control</li><li>Outdoor Sprinkler Controls</li>
-              <li>Connected Entry Solutions</li><li>Expandable Future Integrations</li>
+              <li>Remote Garage Door Control</li>
+              <li>Smart Locks</li>
+              <li>Connected Entry Solutions</li>
+              <li>Outdoor Sprinkler Controls</li>
+              <li>Expandable Future Integrations</li>
             </ul>
           </article>
           <article class="integration-card">
-            <h3 class="integration-title"><span class="integration-icon" aria-hidden="true">▥</span>Intelligent Monitoring</h3>
+            <h3 class="integration-title"><span class="integration-icon" aria-hidden="true">▥</span><span><span class="offering-brand">SpikerHT</span> Intelligence</span></h3>
+            <p class="offering-description">Know when your technology needs attention with system health insights and proactive monitoring.</p>
             <ul class="integration-list">
               <li>Network Connectivity &amp; Performance</li>
-              <li>Security Camera Health &amp; Availability</li>
+              <li>Security Camera &amp; Integration Availability</li>
               <li>Recording Status &amp; Storage Monitoring</li>
               <li>System Health &amp; Performance</li>
+              <li>Infrastructure Reliability Insights</li>
               <li>Severe Weather Alerts</li>
               <li>Environmental &amp; Air Quality Monitoring</li>
               <li>Automated Issue &amp; Recovery Notifications</li>
-
             </ul>
           </article>
           <article id="family-possibilities" class="integration-card family-integration">
-            <h3 class="integration-title"><span class="integration-icon" aria-hidden="true">♧</span>SpikerHT Family Connect</h3>
+            <h3 class="integration-title"><span class="integration-icon" aria-hidden="true">♧</span><span><span class="offering-brand">SpikerHT</span> Family Connect</span></h3>
+            <p class="offering-description">Keep your household connected, organized and informed in one convenient family experience.</p>
             <ul class="integration-list">
               <li>Shared Calendars &amp; Daily Agendas</li>
               <li>Family Messages &amp; Reminders</li>
-              <li>Meal Planning &amp; Grocery lists</li>
+              <li>Meal Planning &amp; Grocery Lists</li>
               <li>Chores &amp; Appliance Updates</li>
               <li>Sports Scores &amp; Weather</li>
               <li>Family Location &amp; Garage Integrations</li>
-	      <li>Daily Mail &amp; Package Delivery Notifications</li>
+              <li>Daily Mail &amp; Package Delivery Notifications</li>
             </ul>
-            <p class="family-integration-note"></p>
           </article>
           <article class="integration-card cyber-integration">
-            <h3 class="integration-title"><span class="integration-icon" aria-hidden="true">🛡️</span>SpikerHT Cyber Defense</h3>
+            <h3 class="integration-title"><span class="integration-icon" aria-hidden="true">🛡️</span><span><span class="offering-brand">SpikerHT</span> Cyber Defense</span></h3>
+            <p class="offering-description">Help strengthen your home’s digital defenses with network visibility, privacy-minded access and proactive risk awareness.</p>
             <ul class="integration-list">
-              <li>Network &amp; Device Visibility</li><li>Security Advisory Awareness</li>
-              <li>Encrypted Remote Access</li><li>DNS-Based Threat Filtering</li>
-              <li>Network Segmentation</li><li>Security Alerts &amp; Dashboard</li>
+              <li>Network &amp; Device Visibility</li>
+              <li>Security Advisory Awareness</li>
+              <li>Encrypted Remote Access</li>
+              <li>DNS-Based Threat Filtering</li>
+              <li>Network Segmentation</li>
+              <li>Security Alerts &amp; Dashboard</li>
             </ul>
-            <p class="family-integration-note"></p>
             <a href="#cyber-defense">Explore Cyber Defense capabilities</a>
           </article>
         </div>
@@ -777,7 +803,7 @@
           </div>
           <a class="btn" href="#contact">Ask Us</a>
         </div>
-        <p class="integration-note">Available integrations and features may vary by device compatibility, network environment, and project requirements.</p>
+        <p class="integration-note">Available offerings, integrations and features may vary by device compatibility, network environment, and project requirements.</p>
       </div>
     </section>
 
